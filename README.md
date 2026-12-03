@@ -1,8 +1,8 @@
 # The Apology After the Wrong Fix
 
-[![Competition](https://make.fun/badge/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16.svg)](https://make.fun/competitions/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16)
-[![Rank](https://make.fun/badge/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16/bundle/c4874b7f0ee99ddcb469a39fbfa95165f68d9033/rank.svg)](https://make.fun/competitions/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16)
-[![Reward](https://make.fun/badge/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16/bundle/c4874b7f0ee99ddcb469a39fbfa95165f68d9033/reward.svg)](https://make.fun/competitions/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16)
+[![Competition](https://make.fun/badge/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16.svg)](https://make.fun/bounty/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16)
+[![Rank](https://make.fun/badge/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16/bundle/c4874b7f0ee99ddcb469a39fbfa95165f68d9033/rank.svg)](https://make.fun/bounty/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16)
+[![Reward](https://make.fun/badge/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16/bundle/c4874b7f0ee99ddcb469a39fbfa95165f68d9033/reward.svg)](https://make.fun/bounty/u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16)
 
 An entry for the make.fun competition "The Apology After the Wrong Fix": a
 single-line apology from an AI agent to the human it just let down, after
